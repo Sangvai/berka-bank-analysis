@@ -1,0 +1,5 @@
+status,stage,outcome,loan_count
+A,Completed,Completed without problems,203
+B,Completed,Completed with unpaid loan,31
+C,Ongoing,Current at observation,403
+D,Ongoing,In debt at observation,45

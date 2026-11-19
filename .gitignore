@@ -1,0 +1,10 @@
+/.venv/
+/.cache/
+__pycache__/
+*.py[cod]
+*.asc
+*.sqlite*
+*.db
+/data/
+/outputs/account_month.csv
+.streamlit/secrets.toml

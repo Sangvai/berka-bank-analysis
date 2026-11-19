@@ -1,0 +1,13 @@
+breakdown,segment,completed_loans,unpaid_loans,unpaid_rate_pct,small_segment
+Overall,All completed loans,234,31,13.247863,0
+Duration,12 months,103,10,9.708738,0
+Duration,24 months,75,11,14.666667,0
+Duration,36 months,39,7,17.948718,0
+Duration,48 months,13,2,15.384615,1
+Duration,60 months,4,1,25.000000,1
+Amount,"< 100,000 CZK",155,16,10.322581,0
+Amount,"100,000 to < 200,000 CZK",56,8,14.285714,0
+Amount,"200,000+ CZK",23,7,30.434783,1
+Statement frequency,Monthly,190,22,11.578947,0
+Statement frequency,Weekly,33,6,18.181818,0
+Statement frequency,After transaction,11,3,27.272727,1
