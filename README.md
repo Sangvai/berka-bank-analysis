@@ -2,6 +2,9 @@
 
 Account-level SQL analysis of historical Czech banking records from the PKDD’99 Discovery Challenge. It compares completed loan outcomes and tracks recorded cash flows and balances over 72 calendar months. The project uses Python, pandas, SQLite, and Matplotlib, with an optional local Streamlit view.
 
+### Streamlit Demo
+https://berka-bank-analysis-py4miktyvs4b8fckxzjroh.streamlit.app/
+
 ## Findings
 
 1. **31 of 234 completed loans were unpaid (13.25%).** Of the other 448 loans still ongoing at observation, 45 were in debt.
